@@ -260,3 +260,41 @@ h1 span { color: #d98da4; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
 }
+
+
+/* Festa de encerramento: confetes leves, coloridos e sem bloquear a página. */
+.confetti {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.confetti-piece {
+  position: absolute;
+  top: -24px;
+  left: var(--x);
+  width: 9px;
+  height: 15px;
+  border-radius: 2px;
+  background: hsl(calc(var(--i, 1) * 47), 75%, 72%);
+  animation: confetti-fall var(--duration) var(--delay) ease-in forwards;
+}
+
+.confetti-piece:nth-child(5n) { background: #f2a6b8; border-radius: 50%; }
+.confetti-piece:nth-child(5n + 1) { background: #f7cc7c; }
+.confetti-piece:nth-child(5n + 2) { background: #a9cbb7; }
+.confetti-piece:nth-child(5n + 3) { background: #b9a8d9; }
+.confetti-piece:nth-child(5n + 4) { background: #f3a17f; width: 7px; height: 12px; }
+
+@keyframes confetti-fall {
+  from { transform: translate3d(0, -5vh, 0) rotate(0); opacity: 1; }
+  to { transform: translate3d(var(--drift), 110vh, 0) rotate(var(--rotation)); opacity: 0; }
+}
+
+.cake-scene:disabled { cursor: default; }
+
+@media (prefers-reduced-motion: reduce) {
+  .confetti-piece { animation-duration: .01ms !important; animation-delay: 0ms !important; }
+}
