@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff4ed">
+  <meta name="description" content="Um bolinho virtual, uma velinha e um desejo. Apague a chama e veja quando a magia a acende de novo.">
+  <title>Um desejo para você ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <p class="eyebrow">UM MOMENTO SÓ SEU</p>
+    <h1>Faça um desejo<span>.</span></h1>
+    <p class="intro" id="instruction">Toque na velinha para apagar a chama.</p>
+
+    <button class="cake-scene" id="candleButton" type="button" aria-label="Apagar a vela">
+      <span class="glow" aria-hidden="true"></span>
+      <span class="flame" id="flame" aria-hidden="true"></span>
+      <span class="wick" aria-hidden="true"></span>
+      <span class="candle">
+        <span class="candle-shine"></span>
+        <span class="wax-drip"></span>
+      </span>
+      <span class="cake-top"></span>
+      <span class="cake-body">
+        <span class="icing icing-one"></span>
+        <span class="icing icing-two"></span>
+        <span class="sprinkles" aria-hidden="true">✦　·　✧　·　✦</span>
+      </span>
+      <span class="cake-plate"></span>
+      <span class="scene-hint" aria-hidden="true">TOQUE PARA APAGAR</span>
+    </button>
+
+    <p class="status" id="status" aria-live="polite">A chama está acesa. ✨</p>
+    <p class="footer-note">Algumas magias acontecem quando a gente menos espera.</p>
+  </main>
+</body>
+</html>
